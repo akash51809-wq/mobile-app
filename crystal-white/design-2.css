@@ -34,3 +34,56 @@ body{background:radial-gradient(ellipse at 50% 0,#c8e1ff 0,#edf5ff 48%,#d8e7ff 1
 .cart{box-shadow:0 0 0 5px #c5e2ff,0 10px 18px #0755bd77,inset 0 3px 5px #fff}
 @keyframes ersFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-5px)}}
 @media(prefers-reduced-motion:no-preference){.avatar,.wallet-icon{animation:ersFloat 4s ease-in-out infinite}.round,.cart{transition:transform .2s,filter .2s}.round:hover,.cart:hover{transform:translateY(-3px);filter:brightness(1.08)}}
+
+
+/* Single screenshot-inspired HTML/CSS dashboard */
+.phone{width:min(100%,860px);padding:12px 16px 100px;border-radius:30px}
+.welcome{grid-template-columns:1fr 1fr;gap:14px}
+.welcome-card,.wallet-card{min-height:130px}
+.main-services{gap:12px}
+.main-service{min-height:145px}
+.offer{min-height:160px}
+.quick-list span{width:68px;height:68px}
+.products{grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.product{min-height:155px}
+.product-art{height:92px}
+.activity-row{min-height:48px}
+.bottom{width:min(calc(100% - 28px),820px);height:78px}
+.bottom .scan{width:82px;height:82px;margin-top:-27px}
+@media(max-width:600px){
+ .phone{padding:8px 8px 92px}
+ .welcome{gap:7px;padding:5px}
+ .welcome-card,.wallet-card{min-height:108px;padding:10px}
+ .welcome-card h1{font-size:20px}
+ .welcome-card small,.wallet-card small{font-size:13px}
+ .wallet-card strong{font-size:20px}
+ .wallet-icon{font-size:35px}
+ .wallet-actions{gap:5px;font-size:9px}
+ .wallet-actions button{padding:5px 7px;font-size:10px}
+ .main-services{gap:7px}
+ .main-service{min-height:122px;flex-direction:column;gap:4px;padding:8px 4px;text-align:center}
+ .main-service .big-icon{font-size:37px}
+ .main-service div{align-items:center}
+ .main-service b{font-size:12px}
+ .main-service small{font-size:9px;padding:5px 7px}
+ .offer{min-height:132px;padding:12px}
+ .offer-copy b{font-size:18px}
+ .offer-copy strong{font-size:20px}
+ .offer-copy em{font-size:30px}
+ .offer-art{font-size:38px}
+ .offer-art span:nth-child(2){font-size:53px}
+ .quick-list span{width:44px;height:44px;font-size:22px}
+ .quick-list a{font-size:9px}
+ .products{grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}
+ .product{padding:5px;min-height:132px}
+ .product-art{height:70px;font-size:40px}
+ .product b{font-size:9px}
+ .product strong{font-size:11px}
+ .product del{font-size:8px}
+ .product .add{width:23px;height:23px}
+ .bottom{height:64px}
+ .bottom .scan{width:64px;height:64px;margin-top:-20px}
+ .bottom a{min-width:43px;font-size:9px}
+ .bottom a span{font-size:22px}
+}
+@media(max-width:380px){.products{grid-template-columns:repeat(2,minmax(0,1fr))}.product{min-height:140px}.product-art{height:76px;font-size:48px}}
