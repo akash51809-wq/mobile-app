@@ -9,3 +9,30 @@
 @media(min-width:600px){body{padding-top:30px}.app-shell{padding:16px 16px 100px}.welcome-wallet{gap:14px}.welcome-card{padding:16px}.primary-services{gap:12px}.service-card{min-height:116px}.product-grid{grid-template-columns:repeat(4,minmax(0,1fr))}.product-image{height:88px}}
 @media(max-width:370px){.app-shell{padding-left:8px;padding-right:8px}.welcome-wallet{grid-template-columns:1fr}.welcome-card{min-height:90px}.avatar-large{width:58px;height:58px;flex-basis:58px}.wallet-card{min-height:105px}.service-card{padding:8px 4px}.service-card b{font-size:10px}.quick-grid span{width:36px;height:36px}.quick-grid a{font-size:9px}.promo-art{font-size:34px}.promo-copy span{font-size:15px}.promo-copy strong{font-size:17px}}
 @media(prefers-reduced-motion:no-preference){.glass-card,.service-card,.product-card,.quick-grid span,.primary-button,.add-button{transition:transform .2s ease,box-shadow .2s ease}.service-card:active,.product-card:active{transform:translateY(1px) scale(.99)}.primary-button:active,.add-button:active{transform:translateY(2px)}}
+
+
+/* Reference-match 3D depth + motion pass */
+.app-shell{border:2px solid #fff;background:linear-gradient(145deg,#fff 0%,#edf5ff 42%,#dceaff 100%);box-shadow:0 28px 70px #2e65c85c,0 8px 18px #6b9de855,inset 0 2px 5px #fff;transform:perspective(1200px);position:relative}
+.app-shell:before{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;background:linear-gradient(125deg,#fff9 0%,transparent 27%,transparent 72%,#9bc9ff20 100%)}
+.glass-card,.section-card,.service-card,.promo-banner,.product-card{border:1px solid #fff;background-image:linear-gradient(145deg,#ffffff 0%,#eff6ff 46%,#dceaff 100%);box-shadow:0 12px 24px #3e70c34a,0 3px 7px #8eb6ef66,inset 0 2px 3px #fff,inset 0 -2px 5px #a6c7f044;position:relative;transform:translateZ(0);transition:transform .28s ease,box-shadow .28s ease}
+.glass-card:after,.section-card:after,.service-card:after,.product-card:after{content:"";position:absolute;inset:1px;border-radius:inherit;pointer-events:none;background:linear-gradient(130deg,#ffffffa8,transparent 35%,transparent 70%,#fff5)}
+.welcome-card,.wallet-card{background:linear-gradient(145deg,#fff 0%,#dff2ff 58%,#b9ddff 100%);box-shadow:0 15px 27px #2674c54d,inset 0 2px 4px #fff,inset 0 -4px 10px #71b9ff55}
+.avatar-large,.avatar-small{box-shadow:0 0 0 3px #fff,0 8px 17px #2367b45e,inset 0 2px 4px #fff}
+.wallet-art,.service-art,.promo-art,.product-image,.quick-grid span{filter:drop-shadow(0 8px 5px #255fa955);transform:translateZ(22px)}
+.service-card{min-height:116px;transform:perspective(650px) rotateX(2deg);background:linear-gradient(145deg,#fff,#e5f2ff 65%,#cde4ff)}
+.service-card:hover,.product-card:hover{transform:perspective(650px) rotateX(0) translateY(-7px) scale(1.025);box-shadow:0 19px 30px #3474c65c,inset 0 2px 4px #fff}
+.service-art{font-size:35px;text-shadow:0 3px 0 #fff,0 8px 10px #2462aa55}
+.primary-button,.service-card small,.promo-copy small,.add-button{box-shadow:0 5px 0 #0646b6,0 9px 15px #075bd566,inset 0 2px 3px #fff9;transition:transform .18s,filter .18s}
+.primary-button:active,.service-card:active small,.add-button:active{transform:translateY(4px);box-shadow:0 1px 0 #0646b6,0 3px 7px #075bd566}
+.promo-banner{background:linear-gradient(115deg,#123eae,#087fe9 62%,#32caff);box-shadow:0 14px 26px #1c64c85c,inset 0 2px 4px #fff9}
+.promo-banner:after{background:linear-gradient(145deg,#fff9,#57baff66);box-shadow:inset 8px 8px 20px #fff9,0 12px 24px #064fa955}
+.product-card{background:linear-gradient(145deg,#fff,#e5efff);box-shadow:0 10px 18px #3f6eaa3b,inset 0 2px 3px #fff}
+.product-image{font-size:56px;text-shadow:0 7px 6px #456b9b66}
+.quick-grid span{width:48px;height:48px;background:linear-gradient(145deg,#fff,#cfe5ff);box-shadow:0 8px 13px #3e6fae44,inset 0 3px 5px #fff,inset 0 -3px 5px #8bbaff55}
+.bottom-nav{background:linear-gradient(180deg,#fff,#dceaff);border:1px solid #fff;box-shadow:0 13px 24px #3865b55c,inset 0 2px 5px #fff}
+.bottom-nav .cart-tab{box-shadow:0 0 0 5px #c5e2ff,0 10px 18px #0755bd77,inset 0 3px 5px #fff}
+@keyframes ersFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-5px)}}
+@keyframes ersShine{0%{background-position:-180% 0}100%{background-position:180% 0}}
+.wallet-art,.promo-art{animation:ersFloat 4s ease-in-out infinite}
+.brand-mark{box-shadow:inset 2px 2px 7px #fff,0 8px 15px #1269dc66,0 0 0 3px #fff}
+@media(prefers-reduced-motion:no-preference){.service-art,.product-image,.wallet-art,.promo-art{animation:ersFloat 4s ease-in-out infinite}.primary-button,.service-card small,.add-button{transition:transform .18s,box-shadow .18s}.primary-button:hover,.service-card:hover small{filter:brightness(1.12);transform:translateY(-2px)}}
